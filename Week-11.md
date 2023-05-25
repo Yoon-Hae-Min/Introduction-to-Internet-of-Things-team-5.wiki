@@ -23,13 +23,13 @@ Welcome to the Introduction-to-Internet-of-Things-team-5 wiki!
 
 ## Schedule
 ### Week 11
-    레퍼런스 조사
-    스케쥴링
-    파트 분배
+    Search references 
+    Scheduling
+    Divide tasks and assign to team members
 
 ### Week 12
-    Admin: 디비 셋팅, 디비에 데이터 축적
-    User: 네비게이션 기능 구현
+    Admin: Set database, accumulate the data obtained by walking around the building in DB.
+    User: Make a navigation
 ### Week 13
     User: Random forest algorithm, data preprocessing
 ### Week 14 ~
