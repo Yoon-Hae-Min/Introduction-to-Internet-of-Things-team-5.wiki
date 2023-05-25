@@ -4,12 +4,13 @@ Welcome to the Introduction-to-Internet-of-Things-team-5 wiki!
 ***
 ## Task
 ### 1. Admin App
-    * 현재 위치에서 AP들의 세기를 받아오는 기능
-    * 현재 위치와, AP들의 세기 정보를 넣을 데이터베이스 구축
-        * 양질의 데이터 구축을 위해 데이터 전처리 과정이 필요
+    * Get a strength of APs in a current location
+    * Set Database for inserting data including location, strength of AP
+        * For a high quality of data, pre-processing is needed
+        * Data Augmentation will be used for pre-processing
 
 ### 2. User App
-    * 현재 위치에서 AP들의 세기를 받아오는 기능
+    * Get a strength of APs in a current location
     * 현재 위치에서 받은 AP들의 세기와 db에 있는 값을 비교하여 현재 위치를 추정
         * 머신러닝중 한 기법인 랜덤 포레스트 사용예정
     * 네비게이션 기능을 위해 ai 공학관 실내 평면도를 픽셀좌표계료 변환 과정 수행
