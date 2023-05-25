@@ -2,21 +2,38 @@ Welcome to the Introduction-to-Internet-of-Things-team-5 wiki!
 
 # Week 11 <05.11 - 05.17>
 ***
+## Main Topic
+    * Indoor Localization using WiFi fingerprinting and random forest algorithm
+    * Navigation using Imu sensor and dijkstra algorithm
 ## Task
-### 1. Admin App
+### 1. Admin App: 윤해민, 김진표
     * Get a strength of APs in a current location
     * Set Database for inserting data including location, strength of AP
         * For a high quality of data, pre-processing is needed
         * Data Augmentation will be used for pre-processing
 
-### 2. User App
+### 2. User App: 이종서, 서은수, 변상연
     * Get a strength of APs in a current location
-    * 현재 위치에서 받은 AP들의 세기와 db에 있는 값을 비교하여 현재 위치를 추정
-        * 머신러닝중 한 기법인 랜덤 포레스트 사용예정
-    * 네비게이션 기능을 위해 ai 공학관 실내 평면도를 픽셀좌표계료 변환 과정 수행
-    * 픽셀좌표계 기반으로 출발지에서 목적지까지의 경로를 Dijkstra 알고리즘을 사용해서 생성
-    * 경로를 추종하면서 imu 데이터를 이용해서 회전, 이동거리를 실시간으로 계산
+    * The strength of Ap received from the current position is passed to the DB using API. 
+    * The server calculates the position by comparing the received value with the value in the DB.
+        * The method of calculating the current position will use random forest, one of machine learning.
+    * Converting the indoor map of the Ai building to the pixel coordinate system for the navigation
+    * Based on the pixel coordinate system, the route from the starting point to the destination is created using the Dijkstra algorithm.
+    * Calculate rotation and movement distance in real time using imu data while following the path
 
+## Schedule
+### Week 11
+    레퍼런스 조사
+    스케쥴링
+    파트 분배
+
+### Week 12
+    Admin: 디비 셋팅, 디비에 데이터 축적
+    User: 네비게이션 기능 구현
+### Week 13
+    User: Random forest algorithm, data preprocessing
+### Week 14 ~
+    Prepare for final presentation
 
 # Member List
 ### 윤해민 (Team Leader)
