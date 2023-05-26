@@ -18,5 +18,6 @@ Configure UI
 
 - Server
 ```
-
+Convert Image to grid map
+Implement path finding algorithm on a grid map
 ```
