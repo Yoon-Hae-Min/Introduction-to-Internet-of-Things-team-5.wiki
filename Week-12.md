@@ -2,18 +2,18 @@
 ### Admin App
 - Front
 ```
-Build the server using AWS, mongoDB, node
-Implement api to register data using REST API
+Get RSSI value and Send AP information to server
 ```
 
 - Server
 ```
-Get RSSI value and Send AP information to server
+Build the server using AWS, mongoDB, node
+Implement api to register data using REST API
 ```
 ### User App
 - Front
 ```
-
+Configure UI
 ```
 
 - Server
