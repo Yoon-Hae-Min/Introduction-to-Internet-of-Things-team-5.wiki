@@ -13,7 +13,8 @@ Implement api to register data using REST API
 ### User App
 - Front
 ```
-Configure UI
+Configure basic UI
+Get device direction through android sensor API
 ```
 
 - Server
