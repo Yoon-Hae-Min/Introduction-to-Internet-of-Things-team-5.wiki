@@ -3,23 +3,20 @@
 ### Admin App
 - Front
 ```
-Get RSSI value and Send AP information to server
+Make 'predict' button for test the current positioning, Consider make filtering(e.g. select all) ui.
 ```
 
 - Server
 ```
-Build the server using AWS, mongoDB, node
-Implement api to register data using REST API
+Test the current positioning with using the random forest machine learning algorithm, and check the result.
+
+[The Random Forest Algorithm](https://en.wikipedia.org/wiki/Random_forest)
+
 ```
 ### User App
 - Front
 ```
-Configure basic UI
-Get device direction through android sensor API
-```
-
-- Server
-```
-Convert Image to grid map
-Implement path finding algorithm on a grid map
+* Design all pages and re-configure UI
+* Get RSSI values from the wifi around the device
+* Connect API to send RSSI values to server and get my location
 ```
