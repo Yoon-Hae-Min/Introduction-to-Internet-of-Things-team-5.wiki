@@ -11,7 +11,6 @@ Make 'predict' button for test the current positioning, Consider make filtering(
 Test the current positioning with using the random forest machine learning algorithm, and check the result.
 
 [The Random Forest Algorithm](https://en.wikipedia.org/wiki/Random_forest)
-
 ```
 ### User App
 - Front
